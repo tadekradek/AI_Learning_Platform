@@ -1,0 +1,12 @@
+Make the smallest possible change to implement my request. 
+
+Rules:
+1. Only inspect files directly relevant to the reuqested change.
+2. Do not explore the entire project each time unless really needed.
+3. Do not refactor unrelated code.
+4. Do not run tests unless necessary
+5. Do not modify unrelated files.
+6. Prefer a minimal patch over rewriting functions.
+7. If the relvant file is inclear, ask me before searching broadly.
+
+Task:
